@@ -14,7 +14,7 @@ const REGEX_NAME = /(?<=score\\)[\s\S]+?(?=\.gs2)/;//不清楚为什么要用\\�
 // 检测左上角的鼠标图案，来判断是否在演奏界面
 const mouseRo = RecognitionObject.TemplateMatch(
     file.ReadImageMatSync("assets/image/mouse.png"),
-    170, 20, 40, 55
+    0, 0, 320, 216
 );
 // const mouseLocator = page.Locator(mouseRo);
 const SCENE_ID = {
